@@ -121,9 +121,11 @@ Room feature types can be ignored.
 
 **Administration > Other > [Users](../users-database-authentication)**
 
-Normally, the users would be authenticated using an [LDAP](../LDAP) or a [CAS](../CAS), or an [OAuth2](../OAuth2) system of the institution. If it is needed to add users outside this system, it is possible to add their usernames and passwords here.
+Normally, the users would be authenticated using an [LDAP](../LDAP) or a [CAS](../CAS), or an [OAuth2](../OAuth2) system of the institution. If it is needed to add users outside this system, it is possible to add their usernames and passwords here. The External ID has to match the [timetabling manager](#managers) in the academic session setup in order for this user to be able to work in UniTime with a role (such as a session administrator or a departmental schedule manager).
 
-*Note:* The External ID has to match the timetabling manager in the academic session setup in order for this user to be able to work in UniTime with a role (such as a session administrator or a departmental schedule manager).
+*Note:* Please note that [Users](../users-database-authentication) can be emptied out, or only contain one or two backup users, if an external authentication is configured. With an external authentication enabled, the [Users](../users-database-authentication) page is typically only used to create API users if they need to be able to authenticate using Basic authentication or an API key. See [UniTime APIs](api#authentication) for more details.
+
+**Important:** Please note that UniTime comes with a few accounts pre-installed (just an `admin` user when blank-data.sql was used; more users when woebegon-data.sql was used). Please review the pre-installed accounts and either change their passwords or remove them once they are no longer needed (e.g., there is at least another system administrator account is created).
 
 ## Course Types
 
