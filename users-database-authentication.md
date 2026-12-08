@@ -14,6 +14,8 @@ The Users (Database Authentication) screen provides an overview of users' authen
 
 **Note:** The API Token is only available when the `unitime.api.canUseToken` is set to `true` in the [Application Configuration](application-configuration). See the [API manual](manuals/api) for more details.
 
+**Important:** Please note that UniTime comes with a few accounts pre-installed (just an `admin` user when blank-data.sql was used; more users when woebegon-data.sql was used). Please review the pre-installed accounts and either change their passwords or remove them once they are no longer needed (e.g., there is at least another system administrator account is created).
+
 ## Details
 
 * **External ID**
